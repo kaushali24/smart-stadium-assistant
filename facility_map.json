@@ -1,0 +1,137 @@
+{
+  "stadium_metadata": {
+    "name": "Smart Indoor Stadium",
+    "location": "Generic Prototype Site",
+    "total_area_sqm": 2335,
+    "standards_compliance": [
+      "SAI Model Designs",
+      "GIZ S4DA Manual"
+    ],
+    "supported_languages": [
+      "english",
+      "sinhala",
+      "tamil"
+    ],
+    "operating_hours": {
+      "open": 8,
+      "close": 22
+    },
+    "match_schedule": [
+      {
+        "id": "match_a",
+        "name": "Match A (Main Hall)",
+        "time": "14:00",
+        "capacity": 50,
+        "booked": 12
+      },
+      {
+        "id": "match_b",
+        "name": "Match B (East Wing)",
+        "time": "14:00",
+        "capacity": 50,
+        "booked": 50
+      }
+    ]
+  },
+  "reservable_resources": {
+    "VB-01": {
+      "name": "Volleyball Court A",
+      "type": "court",
+      "location": "East Wing, Ground Floor",
+      "price_per_hour": 1500,
+      "gate_access": "Gate 02"
+    }
+  },
+  "seating_sections": {
+    "CAT-A": {
+      "name": "VIP Stand",
+      "type": "seat",
+      "price": 5000,
+      "gate_access": "Gate 01"
+    }
+  },
+  "technical_constraints": {
+    "main_hall_clear_height_m": 9.0,
+    "secondary_hall_clear_height_m": 5.0,
+    "first_aid_room_size_m": "2.0m x 1.6m",
+    "lighting_lux_main": 300,
+    "lighting_lux_secondary": 200
+  },
+  "facilities": {
+    "main_hall": {
+      "id": "zone_01",
+      "dimensions": "40m x 20m",
+      "flooring": "High-impact timber / Matte weed",
+      "clear_height": "9m",
+      "suitable_sports": [
+        "Badminton",
+        "Basketball",
+        "Volleyball",
+        "Netball"
+      ],
+      "accessibility": "Full wheelchair access"
+    },
+    "secondary_hall": {
+      "id": "zone_02",
+      "dimensions": "13m x 21m",
+      "flooring": "Synthetic Polyurethane",
+      "clear_height": "5m",
+      "suitable_sports": [
+        "Table Tennis",
+        "Judo",
+        "Wrestling",
+        "Boxing"
+      ]
+    },
+    "first_aid_room": {
+      "id": "medical_01",
+      "dimensions": "2.0m x 1.6m",
+      "location": "Ground Floor, adjacent to Secondary Hall",
+      "equipment": [
+        "Drinking water",
+        "Physiotherapy table",
+        "First aid kits"
+      ],
+      "compliance_ref": "GIZ S4DA Manual Section 4.2"
+    },
+    "changing_rooms": {
+      "id": "utility_01",
+      "capacity_per_room": 30,
+      "total_rooms": 2,
+      "features": [
+        "Showers",
+        "Lockers",
+        "Toilets"
+      ],
+      "area_sqm": 75
+    },
+    "juice_bar": {
+      "id": "refresh_01",
+      "status": "Operational",
+      "stock_alert_threshold": 10,
+      "compliance_ref": "SAI Requirement #10"
+    }
+  },
+  "safety_protocols": {
+    "emergency_contacts": {
+      "security_main": "security.main@stadium.lk",
+      "facility_manager": "facility.manager@stadium.lk"
+    },
+    "entrance_routing": {
+      "entrance_1": "security.main@stadium.lk",
+      "entrance_2": "medical.team@stadium.lk",
+      "general": "safety.general@stadium.lk"
+    },
+    "high_risk_keywords": [
+      "fire",
+      "smoke",
+      "injury",
+      "collapse",
+      "bleeding",
+      "unconscious",
+      "fainted",
+      "gas leak",
+      "panic"
+    ]
+  }
+}
