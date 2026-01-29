@@ -1,7 +1,7 @@
 import os
 import sys
 from dotenv import load_dotenv
-from graph import app
+from agent_graph import app
 
 # Load environment variables
 load_dotenv()

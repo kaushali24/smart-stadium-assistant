@@ -1,4 +1,15 @@
-.env
+# Documentation
+*.md
+
+# System and IDE
 __pycache__/
 *.pyc
-venv/
+.vscode/
+.env
+
+# Runtime Data and Binaries
+bookings.json
+vectorstore/
+knowledge_base/
+ngrok.exe
+reproduce_output.txt

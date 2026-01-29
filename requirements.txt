@@ -9,3 +9,7 @@ pydantic
 streamlit
 pandas
 qrcode[pil]
+pypdf
+faiss-cpu
+sentence-transformers
+qreader

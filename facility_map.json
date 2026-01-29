@@ -22,16 +22,89 @@
         "name": "Match A (Main Hall)",
         "time": "14:00",
         "capacity": 50,
-        "booked": 12
+        "booked": 12,
+        "prices": {
+          "VIP": 2000,
+          "General": 600
+        }
       },
       {
         "id": "match_b",
         "name": "Match B (East Wing)",
         "time": "14:00",
         "capacity": 50,
-        "booked": 50
+        "booked": 50,
+        "prices": {
+          "VIP": 2000,
+          "General": 600
+        }
+      },
+      {
+        "id": "match_c",
+        "name": "Match C (Main Hall)",
+        "time": "10:00 (Saturday)",
+        "capacity": 50,
+        "booked": 0,
+        "prices": {
+          "VIP": 2000,
+          "General": 600
+        }
       }
     ]
+  },
+  "resource_registry": {
+    "zones": {
+      "Main Indoor Hall": {
+        "specs": "9m clear height, suitable for Volleyball, Basketball, Netball",
+        "spectator_capacity": 50,
+        "_capacity_note": "spectator_capacity: max audience seating for watching matches",
+        "resources": [
+          "MH-VB-01",
+          "MH-BB-01",
+          "MH-NB-01"
+        ]
+      },
+      "Secondary Hall": {
+        "specs": "5m clear height, suitable for Table Tennis, Judo, Boxing",
+        "spectator_capacity": 30,
+        "_capacity_note": "spectator_capacity: max audience seating for watching matches",
+        "resources": [
+          "SH-TT-01",
+          "SH-JU-01",
+          "SH-BX-01"
+        ]
+      }
+    },
+    "resources": {
+      "MH-VB-01": {
+        "name": "Volleyball Court A (Main)",
+        "type": "Volleyball",
+        "zone": "Main Indoor Hall",
+        "player_capacity": 20,
+        "_comment": "player_capacity: max active participants on court"
+      },
+      "MH-BB-01": {
+        "name": "Basketball Court (Main)",
+        "type": "Basketball",
+        "zone": "Main Indoor Hall",
+        "player_capacity": 20,
+        "_comment": "player_capacity: max active participants on court"
+      },
+      "SH-TT-01": {
+        "name": "Table Tennis Table 1",
+        "type": "Table Tennis",
+        "zone": "Secondary Hall",
+        "player_capacity": 4,
+        "_comment": "player_capacity: max active participants at table"
+      },
+      "SH-JU-01": {
+        "name": "Judo Mat 1",
+        "type": "Judo",
+        "zone": "Secondary Hall",
+        "player_capacity": 4,
+        "_comment": "player_capacity: max active participants on mat"
+      }
+    }
   },
   "reservable_resources": {
     "VB-01": {
@@ -133,5 +206,50 @@
       "gas leak",
       "panic"
     ]
+  },
+  "refreshment_services": {
+    "refresh_01": {
+      "name": "Juice Bar",
+      "location": "East Wing",
+      "operational": true,
+      "items": [
+        {
+          "id": "juice_orange",
+          "name": "Orange Juice",
+          "price": 150,
+          "stock_level": 4,
+          "unit": "glasses"
+        },
+        {
+          "id": "juice_mango",
+          "name": "Mango Juice",
+          "price": 150,
+          "stock_level": 30,
+          "unit": "glasses"
+        },
+        {
+          "id": "juice_lime",
+          "name": "Lime Juice",
+          "price": 120,
+          "stock_level": 15,
+          "unit": "glasses"
+        },
+        {
+          "id": "juice_mixed",
+          "name": "Mixed Fruit Juice",
+          "price": 180,
+          "stock_level": 20,
+          "unit": "glasses"
+        },
+        {
+          "id": "water_bottle",
+          "name": "Bottled Water",
+          "price": 50,
+          "stock_level": 100,
+          "unit": "bottles"
+        }
+      ],
+      "stock_alert_threshold": 10
+    }
   }
 }
